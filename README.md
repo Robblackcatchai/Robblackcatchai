@@ -1,24 +1,23 @@
 ## Hi there 👋
 
-I'm Robin, I graduated from UQO in computer sience. 
+I'm Robin, and I graduated from UQO with a degree in Computer Science.
 
-I'm good with Python, Java, JavaScript, SQL, .NET, HTML and CSS 
-I can use those programe logiciels Éclipse, Intellij, Microsoft 365 and Visual Code Studio 
+I am proficient in Python, Java, JavaScript, SQL, .NET, HTML, and CSS. I also have experience using Eclipse, IntelliJ IDEA, Microsoft 365, and Visual Studio Code.
 
 project that i'm proud of:
 
-I did a multi-interface programe in java.
+I developed a multi-interface application in Java.
 
 https://github.com/Robblackcatchai/portfolio-multi-interface
 
-I multi agent simulation of a pendemic with Gama
+I created a multi-agent simulation of a pandemic using GAMA.
 
 https://github.com/Robblackcatchai/multi-agent-test/tree/main
 
-I work with a team to make a sql data base for a fictionel soccer team
+I worked with a team to design and develop a SQL database for a fictional soccer league.
 
 https://github.com/Robblackcatchai/Data-base-soccer-league-SQL
 
-We also did a prototype for a gas station
+I also collaborated with a team to create a prototype for a gas station management system.
 
 https://github.com/Robblackcatchai/Gas_station_systeme

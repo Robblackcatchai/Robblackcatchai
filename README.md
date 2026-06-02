@@ -21,3 +21,7 @@ https://github.com/Robblackcatchai/Data-base-soccer-league-SQL
 I also collaborated with a team to create a prototype for a gas station management system.
 
 https://github.com/Robblackcatchai/Gas_station_systeme
+
+This is a of Security Analysis of CVE-2021-3156 (Baron Samedit) 
+
+https://github.com/Robblackcatchai/porfolio-Baron-Samedit

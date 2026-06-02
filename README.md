@@ -1,38 +1,73 @@
-## Hi there// Bonjour 👋
+# Hi there 👋
 
-I'm Robin, and I graduated from UQO with a degree in Computer Science.
-I am proficient in Python, Java, JavaScript, SQL, .NET, HTML, and CSS. 
-I also have experience using Eclipse, IntelliJ IDEA, Microsoft 365, and Visual Studio Code.
+I'm Robin, a Computer Science graduate from UQO. I'm passionate about building scalable applications and exploring new technologies.
 
-Je m'appel Robin et je suis un gratué de l'UQO en sience de l'informatique.
-J'ai des compétences en Python, Java, JavaScript, SQL, .NET, HTML et CSS.
-J'ai également de l'expérience avec les logiciels et environnements de développement suivants : Eclipse, IntelliJ IDEA, Microsoft 365 et Visual Studio Code.
+## 💻 Technical Skills
 
-## These are the projects I'm proud of: // voici les projet dont je suis fier:
+- **Languages:** Python, Java, JavaScript, SQL, .NET, HTML, CSS
+- **Tools & IDEs:** Eclipse, IntelliJ IDEA, Visual Studio Code, Microsoft 365
 
-I developed a multi-interface application in Java.//
-Développement d'une application multi-interface en Java.
+## 🎯 Featured Projects
 
-https://github.com/Robblackcatchai/portfolio-multi-interface
+### 1. 🖥️ Multi-Interface Application (Java)
+A comprehensive desktop application with multiple user interfaces.
+- **Tech:** Java
+- **Repo:** [portfolio-multi-interface](https://github.com/Robblackcatchai/portfolio-multi-interface)
 
-I created a multi-agent simulation of a pandemic using GAMA.//
-Développement d'une simulation de pandémie avec GAMA basée sur un système multi-agent.
+### 2. 🦠 Multi-Agent Pandemic Simulation (GAMA)
+Agent-based simulation modeling pandemic spread and control.
+- **Tech:** GAMA
+- **Repo:** [multi-agent-test](https://github.com/Robblackcatchai/multi-agent-test/tree/main)
 
-https://github.com/Robblackcatchai/multi-agent-test/tree/main
+### 3. ⚽ Soccer League Database (SQL)
+Team project designing and implementing a relational database for league management.
+- **Tech:** SQL
+- **Repo:** [Data-base-soccer-league-SQL](https://github.com/Robblackcatchai/Data-base-soccer-league-SQL)
 
-I worked with a team to design and develop a SQL database for a fictional soccer league.//
-Collaboration au sein d'une équipe pour la conception et le développement d'une base de données SQL destinée à la gestion d'une ligue de soccer fictive.
+### 4. ⛽ Gas Station Management System (.NET)
+Team-developed prototype for managing gas station operations.
+- **Tech:** .NET
+- **Repo:** [Gas_station_systeme](https://github.com/Robblackcatchai/Gas_station_systeme)
 
-https://github.com/Robblackcatchai/Data-base-soccer-league-SQL
+### 5. 🔒 Security Analysis: CVE-2021-3156 (Baron Samedit)
+In-depth analysis of a heap-based buffer overflow vulnerability in Sudo.
+- **Tech:** Security Research
+- **Repo:** [porfolio-Baron-Samedit](https://github.com/Robblackcatchai/porfolio-Baron-Samedit)
 
-I also collaborated with a team to create a prototype for a gas station management system with .NET.//
-Collaboration au sein d'une équipe pour la conception et le développement d'un prototype de système de gestion de station-service utilisant .NET.
+---
 
-https://github.com/Robblackcatchai/Gas_station_systeme
+# Bonjour 👋
 
-This is a of Security Analysis of CVE-2021-3156 (Baron Samedit)//
-Analyse de la vulnérabilité CVE-2021-3156 (Baron Samedit), une faille de type heap-based buffer overflow affectant Sudo.
+Je m'appelle Robin, diplômé en informatique de l'UQO. Je suis passionné par la création d'applications évolutives et l'exploration de nouvelles technologies.
 
-https://github.com/Robblackcatchai/porfolio-Baron-Samedit
+## 💻 Compétences Techniques
 
+- **Langages:** Python, Java, JavaScript, SQL, .NET, HTML, CSS
+- **Outils & IDEs:** Eclipse, IntelliJ IDEA, Visual Studio Code, Microsoft 365
 
+## 🎯 Projets en Vedette
+
+### 1. 🖥️ Application Multi-Interface (Java)
+Une application de bureau complète avec plusieurs interfaces utilisateur.
+- **Technologie:** Java
+- **Repo:** [portfolio-multi-interface](https://github.com/Robblackcatchai/portfolio-multi-interface)
+
+### 2. 🦠 Simulation de Pandémie Multi-Agent (GAMA)
+Simulation basée sur des agents modélisant la propagation et le contrôle d'une pandémie.
+- **Technologie:** GAMA
+- **Repo:** [multi-agent-test](https://github.com/Robblackcatchai/multi-agent-test/tree/main)
+
+### 3. ⚽ Base de Données de Ligue de Soccer (SQL)
+Projet d'équipe pour la conception et le développement d'une base de données relationnelle destinée à la gestion d'une ligue de soccer fictive.
+- **Technologie:** SQL
+- **Repo:** [Data-base-soccer-league-SQL](https://github.com/Robblackcatchai/Data-base-soccer-league-SQL)
+
+### 4. ⛽ Système de Gestion de Station-Service (.NET)
+Prototype développé en équipe pour la gestion des opérations d'une station-service.
+- **Technologie:** .NET
+- **Repo:** [Gas_station_systeme](https://github.com/Robblackcatchai/Gas_station_systeme)
+
+### 5. 🔒 Analyse de Sécurité : CVE-2021-3156 (Baron Samedit)
+Analyse approfondie d'une vulnérabilité de débordement de tampon sur le tas affectant Sudo.
+- **Technologie:** Recherche en Sécurité
+- **Repo:** [porfolio-Baron-Samedit](https://github.com/Robblackcatchai/porfolio-Baron-Samedit)

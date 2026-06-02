@@ -9,7 +9,7 @@ project that i'm proud of:
 
 I did a multi-interface programe in java.
 
-link : https://github.com/Robblackcatchai/portfolio-multi-interface
+https://github.com/Robblackcatchai/portfolio-multi-interface
 
 I multi agent simulation of a pendemic with Gama
 
